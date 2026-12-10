@@ -12,9 +12,11 @@ new tests neither replace nor sign those reports.
 
 ## Verificación manual / Manual verification
 
-ES: Desde la raíz del repositorio o del paquete extraído, ejecuta:
+ES: Desde la raíz del repositorio o de la carpeta `verification-mirror` del ZIP
+extraído, ejecuta:
 
-EN: From the repository root or the extracted package, run:
+EN: From the repository root or the extracted ZIP's `verification-mirror`
+directory, run:
 
 ```sh
 ./verify.sh
@@ -46,7 +48,7 @@ the claim-run timestamp continues to identify the historical test run.
 For a digest obtained through a trusted channel:
 
 ```sh
-python3 verify.py --expected-manifest-sha256 <trusted-mirror-manifest-sha256>
+python3 -I verify.py --expected-manifest-sha256 <trusted-mirror-manifest-sha256>
 ```
 
 An attacker able to replace both files and the unsigned manifest can recompute
@@ -55,10 +57,10 @@ that publication; it is not an independent identity anchor.
 
 To check the historical release signature, provide an independently trusted
 Ed25519 public key. This optional mode requires the Python `cryptography` package
-already installed; the verifier does not install dependencies or use the network:
+already installed in the active environment or system Python:
 
 ```sh
-python3 verify.py --release-public-key <trusted-ed25519-public-key-hex>
+python3 -I verify.py --release-public-key <trusted-ed25519-public-key-hex>
 ```
 
 The minimal Lake project has no third-party dependencies. A first toolchain

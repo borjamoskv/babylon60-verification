@@ -1,6 +1,6 @@
 {
   "schema": "babylon60.verification-mirror/v1",
-  "generated_at": "2026-10-24T01:31:48.747517+00:00",
+  "generated_at": "2026-12-10T11:59:19.644685+00:00",
   "source": {
     "name": "BABYLON-60",
     "remote": "https://github.com/borjamoskv/BABYLON-60",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3745,
-      "sha256": "1b48b9e19bdeb35e519cc43acb9a3e21b49136b6dce45f1756ce3cc04d82c5a6"
+      "bytes": 3793,
+      "sha256": "c6ada593939376cd31ff07c49f6965ec0808b0c82ae7dfb668d4faf0e5e5cadb"
     },
     {
       "path": "RELEASE_MANIFEST.json",
@@ -104,21 +104,21 @@
     },
     {
       "path": "tests/test_mirror_bindings.py",
-      "bytes": 3315,
-      "sha256": "eb5aac135cc076bfae6aa8992b152e2753538b77979b3d4d4026d93358a89854"
+      "bytes": 6941,
+      "sha256": "792bd9aa275ac45a88ec4062ae9d9a6fd39e882e57e842e957c8a85cc32727e4"
     },
     {
       "path": "verify.py",
-      "bytes": 4967,
-      "sha256": "098a7fb445900aabb64634cac1149ca4baa66a3c459800e4cdfb8147016a4030"
+      "bytes": 8754,
+      "sha256": "ae8de04a7857c698effb054e211ae2bd819f94c1a929b90deb6ce4527c09165a"
     },
     {
       "path": "verify.sh",
-      "bytes": 123,
-      "sha256": "f032bec4871139cba8b712493dd9514a1463d5d90a7f898ab32b61770c4e17ab"
+      "bytes": 126,
+      "sha256": "e16761ab1b5ace208fa97a4985370176bc467d15d359aa2dd1f356d8b85d4b3c"
     }
   ],
-  "previous_manifest_sha256": "2840cf6c8bc1dc722480d67a69faa0bb779382c9fdf1be76b785dde77eb8229c",
+  "previous_manifest_sha256": "302b25aba7c7ced7abf7cd406c0808b8e2aba9f8c09ced52ea0e9d9c66a722e9",
   "artifact_updates": {
     "RELEASE_MANIFEST.json": {
       "source_repository": "https://github.com/borjamoskv/BABYLON-60",
