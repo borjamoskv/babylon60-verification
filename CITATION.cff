@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "BABYLON-60 Verification Mirror"
+message: "If you use this verification package, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Moskv"
+    given-names: "Borja"
+    alias: "borjamoskv"
+    # orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
+repository-code: "https://github.com/borjamoskv/babylon60-verification"
+url: "https://babylon60.com/documentacion/#verification-mirror"
+abstract: "Public offline verification mirror for BABYLON-60 separating artifact integrity, signing identity and runtime evidence, including the AX0 Lean proof and historical claim reports."
+keywords:
+  - "formal-verification"
+  - "lean-4"
+  - "ai-agent-authorization"
+  - "integrity-verification"
+  - "babylon-60"
+license-url: "https://github.com/borjamoskv/babylon60-verification/blob/main/LICENSE"
+version: "5.0.1-candidate"
+date-released: "2026-12-10"
