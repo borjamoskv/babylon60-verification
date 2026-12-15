@@ -1,6 +1,6 @@
 {
   "schema": "babylon60.verification-mirror/v1",
-  "generated_at": "2026-12-10T11:59:19.644685+00:00",
+  "generated_at": "2026-12-15T18:21:31.483399+00:00",
   "source": {
     "name": "BABYLON-60",
     "remote": "https://github.com/borjamoskv/BABYLON-60",
@@ -22,6 +22,11 @@
   },
   "assurance_scope": "unsigned_artifact_integrity; historical reports retain their limitations",
   "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 902,
+      "sha256": "344f2b3ac1f7a41afb8249439c18c3fffde0321c0bd2f9c0a8fd938c41cf60f0"
+    },
     {
       "path": "CLAIMS.toml",
       "bytes": 16566,
@@ -118,7 +123,7 @@
       "sha256": "e16761ab1b5ace208fa97a4985370176bc467d15d359aa2dd1f356d8b85d4b3c"
     }
   ],
-  "previous_manifest_sha256": "302b25aba7c7ced7abf7cd406c0808b8e2aba9f8c09ced52ea0e9d9c66a722e9",
+  "previous_manifest_sha256": "37601012f85efd731efc8b7a516c2165ad17a9f5ccb326be2adba134ef87cf26",
   "artifact_updates": {
     "RELEASE_MANIFEST.json": {
       "source_repository": "https://github.com/borjamoskv/BABYLON-60",
@@ -126,6 +131,10 @@
       "working_tree_dirty": true,
       "sha256": "e0d5f43ea76bba9c0c5861f1f9acec77206bd159bd1f1cb586431496e7786fd9",
       "scope": "Unsigned manifest for the already recorded historical claim run; not a new runtime execution or current-tree attestation. Original manifest preserved in reports/historical-release-manifest.json."
+    },
+    "CITATION.cff": {
+      "sha256": "344f2b3ac1f7a41afb8249439c18c3fffde0321c0bd2f9c0a8fd938c41cf60f0",
+      "scope": "Citation metadata only (CFF 1.2.0). Does not modify claims, proofs, reports or the recorded claim run."
     }
   }
 }
